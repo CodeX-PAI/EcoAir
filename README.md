@@ -361,3 +361,30 @@ It also highlights the importance of data quality, exploratory analysis, and vis
 
 This project was developed for academic and educational purposes.
 Contributer: Sheema Awais
+
+## 🔍 Key Findings
+
+- Gulberg III recorded the highest mean PM2.5 (79.99) among the four OpenAQ monitoring stations.
+- Sandha Road recorded the lowest mean PM2.5 (60.00).
+- All 940 OpenAQ records passed Pydantic validation, so the dataset is consistent and ready for analysis.
+- Comparing stations shows that air quality can vary noticeably between locations in the same city.
+
+## ⚠️ Limitations
+
+- The dataset covers a limited time period and only four monitoring stations.
+- OpenAQ and Open-Meteo measure different parameters, so they are analyzed separately.
+- Results depend on the data available at the time of collection.
+
+## 🔮 Future Improvements
+
+- Add more monitoring stations and a longer time range.
+- Add machine learning models to predict PM2.5 levels.
+- Add an Air Quality Index (AQI) category for each reading.
+- Add map-based visualizations of the stations.
+- Deploy the dashboard online.
+
+  ## 👥 Contributors
+
+- Inshra: README documentation (key findings, limitations and future improvements)
+- Sheema: README contribution and app.py updates
+
