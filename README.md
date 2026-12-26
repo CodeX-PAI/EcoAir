@@ -383,8 +383,4 @@ Contributer: Sheema Awais
 - Add map-based visualizations of the stations.
 - Deploy the dashboard online.
 
-  ## 👥 Contributors
-
-- Inshra: README documentation (key findings, limitations and future improvements)
-- Sheema: README contribution and app.py updates
-
+  
