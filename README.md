@@ -67,7 +67,7 @@ EcoAir uses this dataset for pollutant analysis and environmental trend explorat
 - Ozone (O₃)
 - Nitrogen Dioxide (NO₂)
 - Sulphur Dioxide (SO₂)
-- Carbon Monoxide (CO)
+- Carbon Dioxide (CO₂)
 
 The Open-Meteo dataset contains **336 records and 11 columns**, including timestamps, pollutant measurements, geographic coordinates, and data source information.
 
@@ -229,6 +229,8 @@ EcoAir/
 ├── app.py
 ├── database.py
 ├── extract_openmeteo.py
+├── extract_openaq.py
+├── .env.example
 ├── validate_multi_station.py
 ├── analyze_multi_station.py
 ├── analyze_openmeteo.py
