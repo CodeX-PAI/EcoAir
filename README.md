@@ -262,8 +262,6 @@ EcoAir/
 └── .gitignore
 ```
 
-*Note: Generated datasets and analysis outputs may vary depending on the latest data collection and analysis runs.*
-
 ## 🚀 Installation and Setup
 
 ### Prerequisites
@@ -318,19 +316,6 @@ streamlit run app.py
 
 The dashboard will open in your local browser.
 
-## 📦 Dependencies
-
-Project dependencies are listed in `requirements.txt`.
-
-Main libraries include:
-
-- requests
-- python-dotenv
-- pydantic
-- pandas
-- matplotlib
-- streamlit
-- plotly
 
 ## 📷 Dashboard Preview
 
@@ -344,25 +329,6 @@ Watch the project demonstration video to explore the EcoAir dashboard, including
 
 [▶ Watch the EcoAir Dashboard Demo](submission_evidence/EcoAir%20Demo.webm)
 
-## 🌍 Project Significance
-
-EcoAir demonstrates how data science and programming techniques can be applied to environmental monitoring.
-
-By combining API-based data collection, validation, structured storage, statistical analysis, and interactive visualization, the project provides a practical workflow for exploring air quality data.
-
-It also highlights the importance of data quality, exploratory analysis, and visualization in making environmental datasets more understandable.
-
-## 👩‍💻 Academic Project
-
-- **Course:** Programming for AI
-- **Project:** ETL + EDA Pipeline
-- **Project Theme:** Air Quality & Public Health Tracker (Eco-Tech)
-- **Focus:** Sensor Data Validation & Geospatial Analysis
-
-## 📄 License
-
-This project was developed for academic and educational purposes.
-Contributer: Sheema Awais
 
 ## 🔍 Key Findings
 
@@ -377,12 +343,6 @@ Contributer: Sheema Awais
 - OpenAQ and Open-Meteo measure different parameters, so they are analyzed separately.
 - Results depend on the data available at the time of collection.
 
-## 🔮 Future Improvements
 
-- Add more monitoring stations and a longer time range.
-- Add machine learning models to predict PM2.5 levels.
-- Add an Air Quality Index (AQI) category for each reading.
-- Add map-based visualizations of the stations.
-- Deploy the dashboard online.
 
   
